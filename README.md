@@ -80,3 +80,6 @@ node server.js
 
 * **Excluir**
 ![Excluir Uso](excluir_usos_IA.png)
+
+## Diagrama de classes
+![diagrama](./diagrama.png)
